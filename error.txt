@@ -1,0 +1,11 @@
+Windows fatal exception: access violation
+
+Current thread 0x00002874 (most recent call first):
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 354 in _open_connection
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\abstracts.py", line 1604 in connect
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\connection_cext.py", line 142 in __init__
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python313\Lib\site-packages\mysql\connector\pooling.py", line 322 in connect
+  File "C:\Users\hp\Desktop\databace_pro\smart_store_app.py", line 48 in db_exec
+  File "C:\Users\hp\Desktop\databace_pro\smart_store_app.py", line 230 in refresh
+  File "C:\Users\hp\Desktop\databace_pro\smart_store_app.py", line 894 in main
+  File "C:\Users\hp\Desktop\databace_pro\smart_store_app.py", line 897 in <module>
